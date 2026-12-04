@@ -1,25 +1,27 @@
-<h1 align="center">Hi there, I'm Adeeb</h1>
-<h3 align="center">I'm an Information Science undergraduate at Ramaiah Institute of Technology, Bangalore.</h3>
+# Hi, I'm Adeeb 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=adeebkm&label=Profile%20views&color=0e75b6&style=flat" alt="adeebkm" /> </p>
+M.S. Artificial Intelligence student at **George Mason University** (after an M.S. in Data Analytics Engineering there). I work on **privacy and security of AI systems**: whether a model has really *unlearned* someone's data after a deletion request, and whether people can understand and trust that answer.
 
-- ☘ I'm currently learning **python 🎃**
+[Website](https://adeebkm.in) · [LinkedIn](https://www.linkedin.com/in/adeebkm)
 
-- 📗 I like to write **poems and short stories**
+## Things I've built
 
-- 👯 I’m looking to collaborate with **other content creators**
+- **[emotranslate](https://github.com/adeebkm/emotranslate)**: translation that keeps how a message *feels*, and measures whether it did. It scores the source's emotion, translates with that as guidance, checks the result, and retries when the emotion drifts. Python library, CLI and MCP server, MIT-licensed.
+- **ClimateGPT MCP server** (graduate capstone with Erasmus.AI): I built the MCP server that gives ClimateGPT access to UNDP climate data for 253 countries, but only through 12 fixed, validated tools. It's a small case study in limiting what an LLM can ask for. Presented as a poster at STAR-TIDES 2026.
+- **What AI apps promise when you disconnect Gmail**: an audit of the privacy pages of 30 AI apps that connect to Gmail or Calendar. Only 4 say whether disconnecting deletes the data they already collected.
+- **Research tools for IRB studies**: simulated Google, LinkedIn and Facebook pages that record how people look someone up, plus an ad experiment app comparing reels and feed formats.
+- **UAV route planning** (IISc, Boeing-funded): an A* drone planner over live weather, terrain and population risk maps, with route calculation 50% faster on a new Django, Docker and MySQL backend.
 
+## Open source
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/adeeb-khaja-mohamed-bb8387204" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adeeb-khaja-mohamed" height="30" width="40" /></a>
-<a href="https://instagram.com/adeebk.m" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="adeebk.m" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/adeeb_kmd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="adeeb_kmd" height="30" width="40" /></a>
-</p>
+- [Qiskit/qiskit-sqd#464](https://github.com/Qiskit/qiskit-sqd/pull/464): test coverage for the configuration-recovery callback
+- [aio-libs/aiomysql#1110](https://github.com/aio-libs/aiomysql/pull/1110): fix `IN (...)` sequence parameters breaking with PyMySQL 1.2.4
+- [aio-libs/aiomysql#1109](https://github.com/aio-libs/aiomysql/pull/1109), [#1111](https://github.com/aio-libs/aiomysql/pull/1111): canonical docs URL, security policy
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## Tools I use
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=adeebkm&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="adeebkm" /></p>
+Python · R · SQL · JavaScript · PyTorch · Hugging Face · scikit-learn · LangChain / LangGraph · Claude API · MCP (FastMCP) · Django · Flask · PostgreSQL / MySQL · Docker · AWS (Solutions Architect Associate)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=adeebkm&show_icons=true&locale=en&theme=tokyonight" alt="adeebkm" /></p>
+## Outside the code
+
+President of the **Collective Organizations of South Asia (COSA)** at GMU. I also write poems and short stories.
