@@ -14,7 +14,12 @@ M.S. Artificial Intelligence student at **George Mason University** (after an M.
 
 ## Open source
 
+**Merged**
 - [Qiskit/qiskit-sqd#464](https://github.com/Qiskit/qiskit-sqd/pull/464): test coverage for the configuration-recovery callback
+- [mxsm/rocketmq-rust#13597](https://github.com/mxsm/rocketmq-rust/pull/13597): correct the NameServer configuration precedence in the English and Chinese READMEs
+- [mxsm/rocketmq-rust#13598](https://github.com/mxsm/rocketmq-rust/pull/13598), [#13600](https://github.com/mxsm/rocketmq-rust/pull/13600): accurate API docs for extension-field access and tiered-storage dispatch
+
+**In review**
 - [aio-libs/aiomysql#1110](https://github.com/aio-libs/aiomysql/pull/1110): fix `IN (...)` sequence parameters breaking with PyMySQL 1.2.4
 - [aio-libs/aiomysql#1109](https://github.com/aio-libs/aiomysql/pull/1109), [#1111](https://github.com/aio-libs/aiomysql/pull/1111): canonical docs URL, security policy
 
