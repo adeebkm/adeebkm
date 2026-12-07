@@ -24,6 +24,7 @@ M.S. Artificial Intelligence student at **George Mason University** (after an M.
 - [aio-libs/aiomysql#1109](https://github.com/aio-libs/aiomysql/pull/1109): point the package metadata at the canonical docs URL
 
 **In review**
+- [mxsm/rocketmq-rust#13820](https://github.com/mxsm/rocketmq-rust/pull/13820), [#13821](https://github.com/mxsm/rocketmq-rust/pull/13821), [#13822](https://github.com/mxsm/rocketmq-rust/pull/13822): store and controller API docs, runnable filter doctest
 - [aio-libs/aiomysql#1110](https://github.com/aio-libs/aiomysql/pull/1110): fix `IN (...)` sequence parameters breaking with PyMySQL 1.2.4
 - [aio-libs/aiomysql#1111](https://github.com/aio-libs/aiomysql/pull/1111): security policy
 - [Qiskit/qiskit-addon-mthree#292](https://github.com/Qiskit/qiskit-addon-mthree/pull/292): document the real default correction distance
