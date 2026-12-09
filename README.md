@@ -21,10 +21,10 @@ M.S. Artificial Intelligence student at **George Mason University** (after an M.
 - [mxsm/rocketmq-rust#13668](https://github.com/mxsm/rocketmq-rust/pull/13668), [#13669](https://github.com/mxsm/rocketmq-rust/pull/13669), [#13670](https://github.com/mxsm/rocketmq-rust/pull/13670): API docs for message-builder errors, offset-store setup and one-way sends
 - [graphistry/pygraphistry#2530](https://github.com/graphistry/pygraphistry/pull/2530): announce the Python 3.8 deprecation
 - [mxsm/rocketmq-rust#13715](https://github.com/mxsm/rocketmq-rust/pull/13715), [#13716](https://github.com/mxsm/rocketmq-rust/pull/13716), [#13717](https://github.com/mxsm/rocketmq-rust/pull/13717): broker, NameServer and store API docs
+- [mxsm/rocketmq-rust#13820](https://github.com/mxsm/rocketmq-rust/pull/13820), [#13821](https://github.com/mxsm/rocketmq-rust/pull/13821), [#13822](https://github.com/mxsm/rocketmq-rust/pull/13822): store and controller API docs, runnable filter doctest
 - [aio-libs/aiomysql#1109](https://github.com/aio-libs/aiomysql/pull/1109): point the package metadata at the canonical docs URL
 
 **In review**
-- [mxsm/rocketmq-rust#13820](https://github.com/mxsm/rocketmq-rust/pull/13820), [#13821](https://github.com/mxsm/rocketmq-rust/pull/13821), [#13822](https://github.com/mxsm/rocketmq-rust/pull/13822): store and controller API docs, runnable filter doctest
 - [aio-libs/aiomysql#1110](https://github.com/aio-libs/aiomysql/pull/1110): fix `IN (...)` sequence parameters breaking with PyMySQL 1.2.4
 - [aio-libs/aiomysql#1111](https://github.com/aio-libs/aiomysql/pull/1111): security policy
 - [Qiskit/qiskit-addon-mthree#292](https://github.com/Qiskit/qiskit-addon-mthree/pull/292): document the real default correction distance
