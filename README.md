@@ -25,10 +25,10 @@ M.S. Artificial Intelligence student at **George Mason University** (after an M.
 - [mxsm/rocketmq-rust#14027](https://github.com/mxsm/rocketmq-rust/pull/14027), [#14028](https://github.com/mxsm/rocketmq-rust/pull/14028), [#14029](https://github.com/mxsm/rocketmq-rust/pull/14029), [#14030](https://github.com/mxsm/rocketmq-rust/pull/14030), [#14031](https://github.com/mxsm/rocketmq-rust/pull/14031): targeted dependency updates for the SRE UI and Rust workspaces, keeping unrelated lockfile entries unchanged
 - [mxsm/rocketmq-rust#14065](https://github.com/mxsm/rocketmq-rust/pull/14065): update `@radix-ui/react-tabs` in the SRE UI
 - [aio-libs/aiomysql#1109](https://github.com/aio-libs/aiomysql/pull/1109): point the package metadata at the canonical docs URL
+- [mxsm/rocketmq-rust#14603](https://github.com/mxsm/rocketmq-rust/pull/14603), [#14604](https://github.com/mxsm/rocketmq-rust/pull/14604), [#14605](https://github.com/mxsm/rocketmq-rust/pull/14605), [#14606](https://github.com/mxsm/rocketmq-rust/pull/14606), [#14607](https://github.com/mxsm/rocketmq-rust/pull/14607), [#14608](https://github.com/mxsm/rocketmq-rust/pull/14608), [#14609](https://github.com/mxsm/rocketmq-rust/pull/14609): correct Rustdoc for broker config, filters, transport, store, auth, telemetry and runtime APIs against what the code does
 
 **In review**
 - [apache/hudi-rs#1236](https://github.com/apache/hudi-rs/pull/1236): rename instant and file time fields to the Hudi Java names
-- [mxsm/rocketmq-rust#14603](https://github.com/mxsm/rocketmq-rust/pull/14603), [#14604](https://github.com/mxsm/rocketmq-rust/pull/14604), [#14605](https://github.com/mxsm/rocketmq-rust/pull/14605), [#14606](https://github.com/mxsm/rocketmq-rust/pull/14606), [#14607](https://github.com/mxsm/rocketmq-rust/pull/14607), [#14608](https://github.com/mxsm/rocketmq-rust/pull/14608), [#14609](https://github.com/mxsm/rocketmq-rust/pull/14609): correct Rustdoc for broker config, filters, transport, store, auth, telemetry and runtime APIs against what the code does
 - [aio-libs/aiomysql#1110](https://github.com/aio-libs/aiomysql/pull/1110): fix `IN (...)` sequence parameters breaking with PyMySQL 1.2.4
 - [Qiskit/qiskit-addon-mthree#292](https://github.com/Qiskit/qiskit-addon-mthree/pull/292): document the real default correction distance
 
